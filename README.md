@@ -3,10 +3,11 @@
 | Project detail | Information |
 |---|---|
 | Group | Pa-Hub Lang |
-| Members and roles | PAULA SUEZANE CAUSAPIN |
-                    | SHIELA MAY EBREO       |
-                    | PAULEEN JOY SAYAT      |
-                    | JOHN KENNETH VALDEZ    |
+| Members | PAULA SUEZANE CAUSAPIN |
+| Members | SHIELA MAY EBREO  |
+| Members | PAULEEN JOY SAYAT  |
+| Members | JOHN KENNETH VALDEZ  |
+
 
 
 
