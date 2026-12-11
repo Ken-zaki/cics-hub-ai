@@ -1,0 +1,41 @@
+existing_post_id,draft_post_id,draft_title,draft_description,is_duplicate,source
+seed-041,,"CICS department tee orders are open","Pre-order the official CICS shirt in your size. Send payment and claiming details through the form.",true,synthetic
+seed-081,,"JPCS annual dues collection","Pay your yearly JPCS membership dues using the payment instructions shared by the officers.",true,synthetic
+seed-085,,"ACCESS membership payment deadline","Submit the ACCESS membership fee before the due date so your registration stays active.",true,synthetic
+seed-089,,"INTESS semester dues are now due","Settle your semester membership payment with the INTESS treasurer.",true,synthetic
+seed-093,,"Renew your membership this term","Returning students can renew their organization membership by submitting the renewal form.",true,synthetic
+seed-097,,"CICS SC member contribution update","Please send your student council contribution through the announced payment channel.",true,synthetic
+seed-101,,"Final day for organization dues","Pay your org membership dues before the deadline to avoid missing this collection.",true,synthetic
+seed-105,,"New members sign-up and fee details","Register to join the organization and review the membership payment guide.",true,synthetic
+seed-109,,"Annual dues payment confirmation","Officers are verifying submitted payments for the yearly membership collection.",true,synthetic
+seed-113,,"Pay the membership fee in installments","Students may split the organization membership payment into smaller installments.",true,synthetic
+seed-121,,"Beginner Python workshop at no cost","Join a free introductory session to learn Python programming basics.",true,synthetic
+seed-125,,"GitHub and Git bootcamp for new users","Learn version control and how to collaborate on GitHub in this beginner training.",true,synthetic
+seed-129,,"CICS student resume clinic","Get help improving your resume and preparing for internship applications.",true,synthetic
+seed-133,,"Learn the basics of UI/UX","Explore user interface and user experience design in this introductory session.",true,synthetic
+seed-137,,"Cyber safety awareness seminar","Attend a session about cybersecurity risks and safe online practices.",true,synthetic
+seed-141,,"Excel formulas and chart workshop","Practice spreadsheet formulas and learn how to create charts in Excel.",true,synthetic
+seed-145,,"Research writing help desk hours","Book a consultation for guidance on academic research writing.",true,synthetic
+seed-149,,"Flutter app development introduction","Join a beginner class on creating mobile applications with Flutter.",true,synthetic
+seed-153,,"Visualize data using Python","Learn ways to build clear data visualizations with Python tools.",true,synthetic
+seed-157,,"Tech internship career discussion","Hear industry guests discuss technology internships and career paths.",true,synthetic
+seed-001,seed-041,,,"false",synthetic
+seed-005,seed-121,,,"false",synthetic
+seed-009,seed-049,,,"false",synthetic
+seed-013,seed-053,,,"false",synthetic
+seed-017,seed-025,,,"false",synthetic
+seed-021,seed-065,,,"false",synthetic
+seed-029,seed-081,,,"false",synthetic
+seed-033,seed-125,,,"false",synthetic
+seed-037,seed-073,,,"false",synthetic
+seed-041,seed-137,,,"false",synthetic
+seed-045,seed-129,,,"false",synthetic
+seed-049,seed-153,,,"false",synthetic
+seed-053,seed-093,,,"false",synthetic
+seed-057,seed-141,,,"false",synthetic
+seed-061,seed-101,,,"false",synthetic
+seed-065,seed-145,,,"false",synthetic
+seed-069,seed-089,,,"false",synthetic
+seed-073,seed-157,,,"false",synthetic
+seed-077,seed-109,,,"false",synthetic
+seed-081,seed-033,,,"false",synthetic

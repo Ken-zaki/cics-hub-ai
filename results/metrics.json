@@ -1,0 +1,158 @@
+{
+  "labels": [
+    "Events",
+    "Merch",
+    "Membership Fee",
+    "Educational"
+  ],
+  "dataset": {
+    "rows": 160,
+    "train_rows": 128,
+    "test_rows": 32,
+    "class_counts": {
+      "Events": 40,
+      "Merch": 40,
+      "Membership Fee": 40,
+      "Educational": 40
+    },
+    "source_counts": {
+      "synthetic": 160
+    }
+  },
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "Events": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "Merch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "Membership Fee": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "Educational": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        }
+      }
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "Events": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "Merch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "Membership Fee": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "Educational": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        }
+      }
+    }
+  },
+  "cross_validation": {
+    "Logistic Regression": {
+      "accuracy_mean": 0.992,
+      "macro_precision_mean": 0.9928571428571429,
+      "macro_recall_mean": 0.9916666666666668,
+      "macro_f1_mean": 0.9916083916083916,
+      "accuracy_folds": [
+        1.0,
+        1.0,
+        1.0,
+        0.96,
+        1.0
+      ],
+      "macro_precision_folds": [
+        1.0,
+        1.0,
+        1.0,
+        0.9642857142857143,
+        1.0
+      ],
+      "macro_recall_folds": [
+        1.0,
+        1.0,
+        1.0,
+        0.9583333333333334,
+        1.0
+      ],
+      "macro_f1_folds": [
+        1.0,
+        1.0,
+        1.0,
+        0.9580419580419581,
+        1.0
+      ]
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy_mean": 0.992,
+      "macro_precision_mean": 0.9928571428571429,
+      "macro_recall_mean": 0.9916666666666668,
+      "macro_f1_mean": 0.9916083916083916,
+      "accuracy_folds": [
+        1.0,
+        1.0,
+        1.0,
+        0.96,
+        1.0
+      ],
+      "macro_precision_folds": [
+        1.0,
+        1.0,
+        1.0,
+        0.9642857142857143,
+        1.0
+      ],
+      "macro_recall_folds": [
+        1.0,
+        1.0,
+        1.0,
+        0.9583333333333334,
+        1.0
+      ],
+      "macro_f1_folds": [
+        1.0,
+        1.0,
+        1.0,
+        0.9580419580419581,
+        1.0
+      ]
+    }
+  }
+}

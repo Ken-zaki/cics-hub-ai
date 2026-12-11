@@ -1,0 +1,1315 @@
+{
+  "source": "synthetic",
+  "method": "word TF-IDF plus padded per-word character 3-grams; raw term frequency; smoothed IDF; L2 normalization",
+  "search": {
+    "query_count": 34,
+    "minimum_tfidf_score": 0.15,
+    "summary": {
+      "substring": {
+        "precision_at_5": 0.24117647058823533,
+        "mrr": 0.29411764705882354
+      },
+      "tfidf": {
+        "precision_at_5": 0.788235294117647,
+        "mrr": 0.9705882352941176
+      }
+    },
+    "queries": [
+      {
+        "query": "tshirt",
+        "expected_post_ids": [
+          "seed-041",
+          "seed-042",
+          "seed-043",
+          "seed-044",
+          "seed-073",
+          "seed-074",
+          "seed-075",
+          "seed-076"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 1.0,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-075",
+            "seed-073",
+            "seed-074",
+            "seed-076",
+            "seed-043"
+          ]
+        }
+      },
+      {
+        "query": "dept shirt pre order",
+        "expected_post_ids": [
+          "seed-041",
+          "seed-042",
+          "seed-043",
+          "seed-044"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-043",
+            "seed-042",
+            "seed-041",
+            "seed-044",
+            "seed-073"
+          ]
+        }
+      },
+      {
+        "query": "membership fee",
+        "expected_post_ids": [
+          "seed-081",
+          "seed-082",
+          "seed-083",
+          "seed-084",
+          "seed-085",
+          "seed-086",
+          "seed-087",
+          "seed-088"
+        ],
+        "substring": {
+          "precision_at_5": 1.0,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-081",
+            "seed-082",
+            "seed-083",
+            "seed-084",
+            "seed-085"
+          ]
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-087",
+            "seed-105",
+            "seed-085",
+            "seed-083",
+            "seed-081"
+          ]
+        }
+      },
+      {
+        "query": "bayad membership",
+        "expected_post_ids": [
+          "seed-081",
+          "seed-082",
+          "seed-083",
+          "seed-084",
+          "seed-085",
+          "seed-086",
+          "seed-087",
+          "seed-088",
+          "seed-089",
+          "seed-090",
+          "seed-091",
+          "seed-092"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 1.0,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-083",
+            "seed-081",
+            "seed-082",
+            "seed-084",
+            "seed-087"
+          ]
+        }
+      },
+      {
+        "query": "org dues deadline",
+        "expected_post_ids": [
+          "seed-101",
+          "seed-102",
+          "seed-103",
+          "seed-104"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": [
+            "seed-087",
+            "seed-085",
+            "seed-088",
+            "seed-086",
+            "seed-089"
+          ]
+        }
+      },
+      {
+        "query": "installment fee",
+        "expected_post_ids": [
+          "seed-113",
+          "seed-114",
+          "seed-115",
+          "seed-116"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-115",
+            "seed-114",
+            "seed-116",
+            "seed-113"
+          ]
+        }
+      },
+      {
+        "query": "renew membership",
+        "expected_post_ids": [
+          "seed-093",
+          "seed-094",
+          "seed-095",
+          "seed-096"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-095",
+            "seed-093",
+            "seed-094",
+            "seed-096",
+            "seed-105"
+          ]
+        }
+      },
+      {
+        "query": "member contribution",
+        "expected_post_ids": [
+          "seed-097",
+          "seed-098",
+          "seed-099",
+          "seed-100"
+        ],
+        "substring": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-097",
+            "seed-098",
+            "seed-099",
+            "seed-100"
+          ]
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-098",
+            "seed-099",
+            "seed-097",
+            "seed-100",
+            "seed-090"
+          ]
+        }
+      },
+      {
+        "query": "official receipt dues",
+        "expected_post_ids": [
+          "seed-117",
+          "seed-118",
+          "seed-119",
+          "seed-120"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-119",
+            "seed-118",
+            "seed-117",
+            "seed-120",
+            "seed-111"
+          ]
+        }
+      },
+      {
+        "query": "python workshop",
+        "expected_post_ids": [
+          "seed-121",
+          "seed-122",
+          "seed-123",
+          "seed-124"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-121",
+            "seed-123",
+            "seed-122",
+            "seed-124",
+            "seed-153"
+          ]
+        }
+      },
+      {
+        "query": "githb bootcamp",
+        "expected_post_ids": [
+          "seed-125",
+          "seed-126",
+          "seed-127",
+          "seed-128"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-128",
+            "seed-125",
+            "seed-127",
+            "seed-126"
+          ]
+        }
+      },
+      {
+        "query": "resume writing clinic",
+        "expected_post_ids": [
+          "seed-129",
+          "seed-130",
+          "seed-131",
+          "seed-132"
+        ],
+        "substring": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-129",
+            "seed-130",
+            "seed-131",
+            "seed-132"
+          ]
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-131",
+            "seed-130",
+            "seed-129",
+            "seed-132"
+          ]
+        }
+      },
+      {
+        "query": "ui ux design",
+        "expected_post_ids": [
+          "seed-133",
+          "seed-134",
+          "seed-135",
+          "seed-136"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-133",
+            "seed-134",
+            "seed-135",
+            "seed-136"
+          ]
+        }
+      },
+      {
+        "query": "cybersecurity seminar",
+        "expected_post_ids": [
+          "seed-137",
+          "seed-138",
+          "seed-139",
+          "seed-140"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-139",
+            "seed-137",
+            "seed-138",
+            "seed-140"
+          ]
+        }
+      },
+      {
+        "query": "excel formulas charts",
+        "expected_post_ids": [
+          "seed-141",
+          "seed-142",
+          "seed-143",
+          "seed-144"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-143",
+            "seed-141",
+            "seed-142",
+            "seed-144"
+          ]
+        }
+      },
+      {
+        "query": "research writing consult",
+        "expected_post_ids": [
+          "seed-145",
+          "seed-146",
+          "seed-147",
+          "seed-148"
+        ],
+        "substring": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-145",
+            "seed-146",
+            "seed-147",
+            "seed-148"
+          ]
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-145",
+            "seed-146",
+            "seed-148",
+            "seed-147",
+            "seed-130"
+          ]
+        }
+      },
+      {
+        "query": "flutter app dev",
+        "expected_post_ids": [
+          "seed-149",
+          "seed-150",
+          "seed-151",
+          "seed-152"
+        ],
+        "substring": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-149",
+            "seed-150",
+            "seed-151",
+            "seed-152"
+          ]
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-149",
+            "seed-150",
+            "seed-151",
+            "seed-152"
+          ]
+        }
+      },
+      {
+        "query": "data viz python",
+        "expected_post_ids": [
+          "seed-153",
+          "seed-154",
+          "seed-155",
+          "seed-156"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-153",
+            "seed-154",
+            "seed-155",
+            "seed-156"
+          ]
+        }
+      },
+      {
+        "query": "internship tech talk",
+        "expected_post_ids": [
+          "seed-157",
+          "seed-158",
+          "seed-159",
+          "seed-160"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-159",
+            "seed-157",
+            "seed-158",
+            "seed-160",
+            "seed-131"
+          ]
+        }
+      },
+      {
+        "query": "hackathon team",
+        "expected_post_ids": [
+          "seed-037",
+          "seed-038",
+          "seed-039",
+          "seed-040"
+        ],
+        "substring": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-037",
+            "seed-038",
+            "seed-039",
+            "seed-040"
+          ]
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-038",
+            "seed-039",
+            "seed-037",
+            "seed-040"
+          ]
+        }
+      },
+      {
+        "query": "freshies assembly merienda",
+        "expected_post_ids": [
+          "seed-009",
+          "seed-010",
+          "seed-011",
+          "seed-012"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-011",
+            "seed-009",
+            "seed-010",
+            "seed-012"
+          ]
+        }
+      },
+      {
+        "query": "tara game night",
+        "expected_post_ids": [
+          "seed-005",
+          "seed-006",
+          "seed-007",
+          "seed-008"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-006",
+            "seed-005",
+            "seed-007",
+            "seed-008"
+          ]
+        }
+      },
+      {
+        "query": "linis campus volunteers",
+        "expected_post_ids": [
+          "seed-025",
+          "seed-026",
+          "seed-027",
+          "seed-028"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-027",
+            "seed-025",
+            "seed-026",
+            "seed-028",
+            "seed-011"
+          ]
+        }
+      },
+      {
+        "query": "sports fest basketball",
+        "expected_post_ids": [
+          "seed-013",
+          "seed-014",
+          "seed-015",
+          "seed-016"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-015",
+            "seed-014",
+            "seed-013",
+            "seed-016"
+          ]
+        }
+      },
+      {
+        "query": "project expo demo",
+        "expected_post_ids": [
+          "seed-021",
+          "seed-022",
+          "seed-023",
+          "seed-024"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-023",
+            "seed-021",
+            "seed-022",
+            "seed-024"
+          ]
+        }
+      },
+      {
+        "query": "movie marathon friday",
+        "expected_post_ids": [
+          "seed-029",
+          "seed-030",
+          "seed-031",
+          "seed-032"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-031",
+            "seed-029",
+            "seed-030",
+            "seed-032"
+          ]
+        }
+      },
+      {
+        "query": "neon party",
+        "expected_post_ids": [
+          "seed-017",
+          "seed-018",
+          "seed-019",
+          "seed-020"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-019",
+            "seed-018",
+            "seed-017",
+            "seed-020"
+          ]
+        }
+      },
+      {
+        "query": "lanyard order",
+        "expected_post_ids": [
+          "seed-045",
+          "seed-046",
+          "seed-047",
+          "seed-048"
+        ],
+        "substring": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-045",
+            "seed-046",
+            "seed-047",
+            "seed-048"
+          ]
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-047",
+            "seed-046",
+            "seed-048",
+            "seed-045",
+            "seed-071"
+          ]
+        }
+      },
+      {
+        "query": "hoodie size chart",
+        "expected_post_ids": [
+          "seed-049",
+          "seed-050",
+          "seed-051",
+          "seed-052"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-051",
+            "seed-049",
+            "seed-050",
+            "seed-052"
+          ]
+        }
+      },
+      {
+        "query": "laptop stickers",
+        "expected_post_ids": [
+          "seed-053",
+          "seed-054",
+          "seed-055",
+          "seed-056"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-054",
+            "seed-055",
+            "seed-053",
+            "seed-056",
+            "seed-123"
+          ]
+        }
+      },
+      {
+        "query": "tote bag fundraiser",
+        "expected_post_ids": [
+          "seed-057",
+          "seed-058",
+          "seed-059",
+          "seed-060"
+        ],
+        "substring": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-057",
+            "seed-058",
+            "seed-059",
+            "seed-060"
+          ]
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-059",
+            "seed-057",
+            "seed-058",
+            "seed-060"
+          ]
+        }
+      },
+      {
+        "query": "keychains block",
+        "expected_post_ids": [
+          "seed-077",
+          "seed-078",
+          "seed-079",
+          "seed-080"
+        ],
+        "substring": {
+          "precision_at_5": 0.0,
+          "mrr": 0.0,
+          "top_5": []
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-079",
+            "seed-077",
+            "seed-078",
+            "seed-080"
+          ]
+        }
+      },
+      {
+        "query": "shirt claiming",
+        "expected_post_ids": [
+          "seed-073",
+          "seed-074",
+          "seed-075",
+          "seed-076"
+        ],
+        "substring": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-073",
+            "seed-074",
+            "seed-075",
+            "seed-076"
+          ]
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-075",
+            "seed-073",
+            "seed-074",
+            "seed-076",
+            "seed-043"
+          ]
+        }
+      },
+      {
+        "query": "tech summit registration",
+        "expected_post_ids": [
+          "seed-001",
+          "seed-002",
+          "seed-003",
+          "seed-004"
+        ],
+        "substring": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-001",
+            "seed-002",
+            "seed-003",
+            "seed-004"
+          ]
+        },
+        "tfidf": {
+          "precision_at_5": 0.8,
+          "mrr": 1.0,
+          "top_5": [
+            "seed-003",
+            "seed-002",
+            "seed-001",
+            "seed-004",
+            "seed-107"
+          ]
+        }
+      }
+    ]
+  },
+  "duplicates": {
+    "pair_count": 40,
+    "positive_pairs": 20,
+    "negative_pairs": 20,
+    "thresholds": [
+      {
+        "threshold": 0.5,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.7499999999999999,
+        "true_positive": 12,
+        "false_positive": 0,
+        "false_negative": 8
+      },
+      {
+        "threshold": 0.55,
+        "precision": 1.0,
+        "recall": 0.3,
+        "f1": 0.4615384615384615,
+        "true_positive": 6,
+        "false_positive": 0,
+        "false_negative": 14
+      },
+      {
+        "threshold": 0.6,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.18181818181818182,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 18
+      },
+      {
+        "threshold": 0.65,
+        "precision": 1.0,
+        "recall": 0.05,
+        "f1": 0.09523809523809523,
+        "true_positive": 1,
+        "false_positive": 0,
+        "false_negative": 19
+      },
+      {
+        "threshold": 0.7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 20
+      },
+      {
+        "threshold": 0.75,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 20
+      },
+      {
+        "threshold": 0.8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 20
+      },
+      {
+        "threshold": 0.85,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 20
+      },
+      {
+        "threshold": 0.9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 20
+      }
+    ],
+    "recommended_threshold": {
+      "threshold": 0.5,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.7499999999999999,
+      "true_positive": 12,
+      "false_positive": 0,
+      "false_negative": 8
+    },
+    "pairs": [
+      {
+        "existing_post_id": "seed-041",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.6932249363367345
+      },
+      {
+        "existing_post_id": "seed-081",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.41371975939104183
+      },
+      {
+        "existing_post_id": "seed-085",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.4859288711345721
+      },
+      {
+        "existing_post_id": "seed-089",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.43961335849604516
+      },
+      {
+        "existing_post_id": "seed-093",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.6299525875562204
+      },
+      {
+        "existing_post_id": "seed-097",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.5251781147302136
+      },
+      {
+        "existing_post_id": "seed-101",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.32572753995740894
+      },
+      {
+        "existing_post_id": "seed-105",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.44703872294313757
+      },
+      {
+        "existing_post_id": "seed-109",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.4772444186956751
+      },
+      {
+        "existing_post_id": "seed-113",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.555287904275199
+      },
+      {
+        "existing_post_id": "seed-121",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.5191517591624781
+      },
+      {
+        "existing_post_id": "seed-125",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.45747339981383944
+      },
+      {
+        "existing_post_id": "seed-129",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.507583498118911
+      },
+      {
+        "existing_post_id": "seed-133",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.4187230335359353
+      },
+      {
+        "existing_post_id": "seed-137",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.5757607065208186
+      },
+      {
+        "existing_post_id": "seed-141",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.5567509574558832
+      },
+      {
+        "existing_post_id": "seed-145",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.5805208853655585
+      },
+      {
+        "existing_post_id": "seed-149",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.520149390726823
+      },
+      {
+        "existing_post_id": "seed-153",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.5215390881253944
+      },
+      {
+        "existing_post_id": "seed-157",
+        "draft_post_id": null,
+        "is_duplicate": true,
+        "score": 0.5319078792660809
+      },
+      {
+        "existing_post_id": "seed-001",
+        "draft_post_id": "seed-041",
+        "is_duplicate": false,
+        "score": 0.13189732746116525
+      },
+      {
+        "existing_post_id": "seed-005",
+        "draft_post_id": "seed-121",
+        "is_duplicate": false,
+        "score": 0.0728815978545554
+      },
+      {
+        "existing_post_id": "seed-009",
+        "draft_post_id": "seed-049",
+        "is_duplicate": false,
+        "score": 0.2261662399910397
+      },
+      {
+        "existing_post_id": "seed-013",
+        "draft_post_id": "seed-053",
+        "is_duplicate": false,
+        "score": 0.09236545080390383
+      },
+      {
+        "existing_post_id": "seed-017",
+        "draft_post_id": "seed-025",
+        "is_duplicate": false,
+        "score": 0.10315051824601379
+      },
+      {
+        "existing_post_id": "seed-021",
+        "draft_post_id": "seed-065",
+        "is_duplicate": false,
+        "score": 0.12898524734833822
+      },
+      {
+        "existing_post_id": "seed-029",
+        "draft_post_id": "seed-081",
+        "is_duplicate": false,
+        "score": 0.13434085003429633
+      },
+      {
+        "existing_post_id": "seed-033",
+        "draft_post_id": "seed-125",
+        "is_duplicate": false,
+        "score": 0.13067462371348354
+      },
+      {
+        "existing_post_id": "seed-037",
+        "draft_post_id": "seed-073",
+        "is_duplicate": false,
+        "score": 0.10478857871281061
+      },
+      {
+        "existing_post_id": "seed-041",
+        "draft_post_id": "seed-137",
+        "is_duplicate": false,
+        "score": 0.12947584030842413
+      },
+      {
+        "existing_post_id": "seed-045",
+        "draft_post_id": "seed-129",
+        "is_duplicate": false,
+        "score": 0.12387774120170751
+      },
+      {
+        "existing_post_id": "seed-049",
+        "draft_post_id": "seed-153",
+        "is_duplicate": false,
+        "score": 0.18346101022749153
+      },
+      {
+        "existing_post_id": "seed-053",
+        "draft_post_id": "seed-093",
+        "is_duplicate": false,
+        "score": 0.11089861476491168
+      },
+      {
+        "existing_post_id": "seed-057",
+        "draft_post_id": "seed-141",
+        "is_duplicate": false,
+        "score": 0.1385398732044653
+      },
+      {
+        "existing_post_id": "seed-061",
+        "draft_post_id": "seed-101",
+        "is_duplicate": false,
+        "score": 0.2450987341479579
+      },
+      {
+        "existing_post_id": "seed-065",
+        "draft_post_id": "seed-145",
+        "is_duplicate": false,
+        "score": 0.08648939987019436
+      },
+      {
+        "existing_post_id": "seed-069",
+        "draft_post_id": "seed-089",
+        "is_duplicate": false,
+        "score": 0.1790735876025378
+      },
+      {
+        "existing_post_id": "seed-073",
+        "draft_post_id": "seed-157",
+        "is_duplicate": false,
+        "score": 0.09345288554081413
+      },
+      {
+        "existing_post_id": "seed-077",
+        "draft_post_id": "seed-109",
+        "is_duplicate": false,
+        "score": 0.1506198864515197
+      },
+      {
+        "existing_post_id": "seed-081",
+        "draft_post_id": "seed-033",
+        "is_duplicate": false,
+        "score": 0.1282350330676208
+      }
+    ],
+    "same_org_non_duplicate_analysis": {
+      "pair_count": 3120,
+      "threshold_counts": [
+        {
+          "threshold": 0.5,
+          "false_positive_pairs": 0,
+          "false_positive_rate": 0.0
+        },
+        {
+          "threshold": 0.55,
+          "false_positive_pairs": 0,
+          "false_positive_rate": 0.0
+        },
+        {
+          "threshold": 0.6,
+          "false_positive_pairs": 0,
+          "false_positive_rate": 0.0
+        }
+      ],
+      "top_5_non_duplicate_pairs": [
+        {
+          "post_a_id": "seed-110",
+          "title_a": "Payment verification for annual dues",
+          "post_b_id": "seed-118",
+          "title_b": "Official receipt claiming for dues",
+          "score": 0.4366245782673766
+        },
+        {
+          "post_a_id": "seed-096",
+          "title_a": "Membership renewal for returning students",
+          "post_b_id": "seed-108",
+          "title_b": "New member registration and fee guide",
+          "score": 0.4329609027764005
+        },
+        {
+          "post_a_id": "seed-112",
+          "title_a": "Payment verification for annual dues",
+          "post_b_id": "seed-120",
+          "title_b": "Official receipt claiming for dues",
+          "score": 0.42750028923733474
+        },
+        {
+          "post_a_id": "seed-084",
+          "title_a": "Annual JPCS membership dues collection",
+          "post_b_id": "seed-096",
+          "title_b": "Membership renewal for returning students",
+          "score": 0.4213619046888808
+        },
+        {
+          "post_a_id": "seed-109",
+          "title_a": "Payment verification for annual dues",
+          "post_b_id": "seed-117",
+          "title_b": "Official receipt claiming for dues",
+          "score": 0.41775997217931243
+        }
+      ]
+    }
+  }
+}

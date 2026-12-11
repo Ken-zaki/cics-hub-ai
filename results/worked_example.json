@@ -1,0 +1,78 @@
+{
+  "source": "synthetic seed post",
+  "post_id": "seed-001",
+  "title": "CICS Tech Summit registration is open",
+  "text": "CICS Tech Summit registration is open Join student innovators and industry guests for a full day of talks, demos, and networking at the CICS Auditorium. Register by Friday; open to all CICS students.  JPCS members can message our officers for details.",
+  "model": "model/category_model.json",
+  "top_tfidf_terms": [
+    {
+      "term": "open",
+      "weight": "0.307488495163"
+    },
+    {
+      "term": "summit",
+      "weight": "0.218220049278"
+    },
+    {
+      "term": "innovators",
+      "weight": "0.218220049278"
+    },
+    {
+      "term": "industry",
+      "weight": "0.218220049278"
+    },
+    {
+      "term": "guests",
+      "weight": "0.218220049278"
+    },
+    {
+      "term": "talks",
+      "weight": "0.218220049278"
+    },
+    {
+      "term": "demos",
+      "weight": "0.218220049278"
+    },
+    {
+      "term": "networking",
+      "weight": "0.218220049278"
+    }
+  ],
+  "class_scores": [
+    {
+      "label": "Educational",
+      "score": "-0.411370130139"
+    },
+    {
+      "label": "Events",
+      "score": "1.196884846339"
+    },
+    {
+      "label": "Membership Fee",
+      "score": "-0.472092660454"
+    },
+    {
+      "label": "Merch",
+      "score": "-0.313421288608"
+    }
+  ],
+  "softmax_probabilities": [
+    {
+      "label": "Educational",
+      "probability": "0.124407826463"
+    },
+    {
+      "label": "Events",
+      "probability": "0.621303734908"
+    },
+    {
+      "label": "Membership Fee",
+      "probability": "0.117078255507"
+    },
+    {
+      "label": "Merch",
+      "probability": "0.137210183122"
+    }
+  ],
+  "prediction": "Events"
+}
