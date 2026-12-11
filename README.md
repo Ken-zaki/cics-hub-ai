@@ -719,6 +719,6 @@ https://github.com/yeloooooooooooooo/dept-org-portal
 
 We acknowledge the 3rd-year CICS Hub developers credited in the original
 repository for building the campus portal this work integrates with. We also
-thank our Data Science teammates ([PLACEHOLDER: Data Science teammate names])
+thank our Data Science teammates Pa-Hub Lang
 for their planned collaboration on collecting, labeling, and evaluating
 authorized real announcements.
