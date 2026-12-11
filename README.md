@@ -2,11 +2,13 @@
 
 | Project detail | Information |
 |---|---|
-| Group | [PLACEHOLDER: group name] |
-| Members and roles | [PLACEHOLDER: member names and roles] |
-| Course | [PLACEHOLDER: course code and course title] |
-| Professor | [PLACEHOLDER: professor name] |
-| School year | [PLACEHOLDER: school year] |
+| Group | Pa-Hub Lang |
+| Members and roles | PAULA SUEZANE CAUSAPIN |
+                    | SHIELA MAY EBREO       |
+                    | PAULEEN JOY SAYAT      |
+                    | JOHN KENNETH VALDEZ    |
+
+
 
 ## Table of Contents
 
