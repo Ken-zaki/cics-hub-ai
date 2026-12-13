@@ -88,34 +88,31 @@ same normalization, then adds a separate family of character features.
 
 ### TF-IDF
 
-For a term or feature \(t\) in document \(d\), term frequency is its raw count:
+For a term or feature `t` in document `d`, term frequency is its raw count:
 
-$$
-\[
-\operatorname{tf}(t,d)=\operatorname{count}(t,d)
-\]
-$$
+```text
+tf(t, d) = count(t, d)
+```
 
-With \(N\) documents and document frequency \(\operatorname{df}(t)\), scikit-learn
+With `N` documents and document frequency `df(t)`, scikit-learn
 uses smoothed inverse document frequency:
 
-\[
-\operatorname{idf}(t)=\log\left(\frac{1+N}{1+\operatorname{df}(t)}\right)+1
-\]
+```text
+idf(t) = log( (1 + N) / (1 + df(t)) ) + 1
+```
 
 The unnormalized feature weight is:
 
-\[
-\operatorname{tfidf}(t,d)=\operatorname{tf}(t,d)\operatorname{idf}(t)
-\]
+```text
+tfidf(t, d) = tf(t, d) · idf(t)
+```
 
-For a vector \(x\), L2 normalization divides each component by the Euclidean
+For a vector `x`, L2 normalization divides each component by the Euclidean
 norm:
 
-\[
-\hat{x}=\frac{x}{\lVert x\rVert_2},\qquad
-\lVert x\rVert_2=\sqrt{\sum_i x_i^2}
-\]
+```text
+x̂ = x / ‖x‖₂               ‖x‖₂ = √( Σ_i x_i² )
+```
 
 `src/train.py` uses scikit-learn's `TfidfVectorizer` with the shared tokenizer,
 raw term frequency, smoothed IDF, and L2 normalization. The exported category
@@ -126,18 +123,18 @@ training data.
 
 ### Multinomial Logistic Regression
 
-The classifier predicts one of four categories. For class \(k\), its linear
+The classifier predicts one of four categories. For class `k`, its linear
 score is:
 
-\[
-z_k = w_k^\mathsf{T}x+b_k
-\]
+```text
+z_k = w_kᵀ · x + b_k
+```
 
 The multinomial softmax turns the class scores into probabilities:
 
-\[
-P(y=k\mid x)=\frac{\exp(z_k)}{\sum_j \exp(z_j)}
-\]
+```text
+P(y = k | x) = exp(z_k) / Σ_j exp(z_j)
+```
 
 During training, scikit-learn's `LogisticRegression` learns the class weight
 vectors and intercepts by minimizing regularized classification loss over the
@@ -177,12 +174,12 @@ understanding; unrelated synonyms still need shared lexical features.
 Both query and document vectors are TF-IDF weighted and L2-normalized. Cosine
 similarity is:
 
-\[
-\cos(A,B)=\frac{A\cdot B}{\lVert A\rVert_2\lVert B\rVert_2}
-\]
+```text
+cos(A, B) = (A · B) / (‖A‖₂ · ‖B‖₂)
+```
 
 Because the vectors are normalized, the implementation computes the sparse
-dot product \(A\cdot B\). Feed substring matches remain first; other feed
+dot product `A · B`. Feed substring matches remain first; other feed
 results need a score of at least `0.15`. Duplicate Detection currently uses
 the single shared `DUPLICATE_THRESHOLD` constant, set to `0.50`.
 
@@ -580,13 +577,13 @@ After changing labels or training data:
    ```powershell
    Copy-Item model\category_model.json ..\dept-org-portal\assets\models\category_model.json -Force
    Copy-Item tests\golden_predictions.json ..\dept-org-portal\test\golden_predictions.json -Force
-    ```
+   ```
 
 4. From the app root, run:
 
    ```powershell
    flutter test test\category_classifier_test.dart test\text_similarity_test.dart
-    ```
+   ```
 
 This copy process was checked against the current app checkout; its exported
 model and golden file already match the copies in the app.
@@ -714,7 +711,4 @@ https://github.com/yeloooooooooooooo/dept-org-portal
 ## Acknowledgements
 
 We acknowledge the 3rd-year CICS Hub developers credited in the original
-repository for building the campus portal this work integrates with. We also
-thank our Data Science teammates Pa-Hub Lang
-for their planned collaboration on collecting, labeling, and evaluating
-authorized real announcements.
+repository for building the campus portal this work integrates with.
