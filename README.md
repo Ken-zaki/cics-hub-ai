@@ -3,26 +3,20 @@
 | Project detail | Information |
 |---|---|
 | Group | Pa-Hub Lang |
-| Members | PAULA SUEZANE CAUSAPIN |
-| Members | SHIELA MAY EBREO  |
-| Members | PAULEEN JOY SAYAT  |
-| Members | JOHN KENNETH VALDEZ  |
-
-
-
+| Members | PAULA SUEZANE CAUSAPIN<br>SHIELA MAY EBREO<br>PAULEEN JOY SAYAT<br>JOHN KENNETH VALDEZ |
 
 ## Table of Contents
 
 1. [Overview](#overview)
 2. [Background](#background)
 3. [Algorithms](#algorithms)
-   - [Text preprocessing](#51-text-preprocessing)
-   - [TF-IDF](#52-tf-idf)
-   - [Multinomial Logistic Regression](#53-multinomial-logistic-regression)
-   - [Multinomial Naive Bayes](#54-multinomial-naive-bayes)
-   - [Cosine similarity](#55-cosine-similarity)
-   - [Worked example](#56-worked-example)
-   - [Algorithm choices](#57-why-these-algorithms)
+   - [Text preprocessing](#text-preprocessing)
+   - [TF-IDF](#tf-idf)
+   - [Multinomial Logistic Regression](#multinomial-logistic-regression)
+   - [Multinomial Naive Bayes](#multinomial-naive-bayes)
+   - [Cosine similarity](#cosine-similarity)
+   - [Worked example](#worked-example)
+   - [Algorithm choices](#why-these-algorithms)
 4. [Dataset](#dataset)
 5. [Methodology](#methodology)
 6. [Results](#results)
@@ -72,7 +66,7 @@ service.
 
 ## Algorithms
 
-### 5.1 Text preprocessing
+### Text preprocessing
 
 Python's `src/preprocess.py` and Dart's category classifier use the same
 normalization sequence:
@@ -92,7 +86,7 @@ weights. The golden-prediction parity test detects drift in this contract.
 The classifier uses word unigram features. The similarity engine reuses the
 same normalization, then adds a separate family of character features.
 
-### 5.2 TF-IDF
+### TF-IDF
 
 For a term or feature \(t\) in document \(d\), term frequency is its raw count:
 
@@ -128,7 +122,7 @@ Similarity features are assembled at runtime in Dart; their document
 frequencies come from the currently indexed posts, not from the classifier's
 training data.
 
-### 5.3 Multinomial Logistic Regression
+### Multinomial Logistic Regression
 
 The classifier predicts one of four categories. For class \(k\), its linear
 score is:
@@ -153,7 +147,7 @@ The app only displays a suggestion when its largest class probability is at
 least **60%**. This is a UI cutoff, not a guarantee that a prediction is
 correct.
 
-### 5.4 Multinomial Naive Bayes
+### Multinomial Naive Bayes
 
 `MultinomialNB` is trained on the same TF-IDF features as a comparison model.
 It estimates class and feature probabilities with additive smoothing, then
@@ -161,7 +155,7 @@ selects the most probable class. It is a compact, common text-classification
 baseline; in this experiment its holdout and cross-validation results match
 Logistic Regression on the synthetic dataset.
 
-### 5.5 Cosine similarity
+### Cosine similarity
 
 Smart Search and Duplicate Detection use the same runtime sparse-vector
 engine. It combines prefixed word features (`w:`) with prefixed character
@@ -190,7 +184,7 @@ dot product \(A\cdot B\). Feed substring matches remain first; other feed
 results need a score of at least `0.15`. Duplicate Detection currently uses
 the single shared `DUPLICATE_THRESHOLD` constant, set to `0.50`.
 
-### 5.6 Worked example
+### Worked example
 
 `src/worked_example.py` loads the actual exported
 `model/category_model.json`, reads synthetic post `seed-001`, applies the Dart
@@ -226,7 +220,7 @@ Class scores and resulting softmax probabilities:
 cutoff. Reproduce the values with `py src/worked_example.py` or, inside the
 activated virtual environment, `python src/worked_example.py`.
 
-### 5.7 Why these algorithms
+### Why these algorithms
 
 The selected methods are lightweight and can run against local data. The
 following is a qualitative design comparison, not a benchmark measured by this
@@ -406,7 +400,7 @@ sequenceDiagram
         Screen-->>Officer: Show AI suggested label
         opt New post and no manual category choice
             Screen->>Screen: Select suggested category
-        end
+    end
     else Confidence is below 60 percent
         Screen-->>Officer: No suggestion is applied
     end
@@ -584,13 +578,13 @@ After changing labels or training data:
    ```powershell
    Copy-Item model\category_model.json ..\dept-org-portal\assets\models\category_model.json -Force
    Copy-Item tests\golden_predictions.json ..\dept-org-portal\test\golden_predictions.json -Force
-   ```
+    ```
 
 4. From the app root, run:
 
    ```powershell
    flutter test test\category_classifier_test.dart test\text_similarity_test.dart
-   ```
+    ```
 
 This copy process was checked against the current app checkout; its exported
 model and golden file already match the copies in the app.
