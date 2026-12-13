@@ -90,9 +90,9 @@ same normalization, then adds a separate family of character features.
 
 For a term or feature \(t\) in document \(d\), term frequency is its raw count:
 
-\[
+$$
 \operatorname{tf}(t,d)=\operatorname{count}(t,d)
-\]
+$$
 
 With \(N\) documents and document frequency \(\operatorname{df}(t)\), scikit-learn
 uses smoothed inverse document frequency:
